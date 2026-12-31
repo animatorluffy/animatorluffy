@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="274" viewBox="0 0 460 274" role="img" aria-label="@animatorluffy: 10 merged pull requests">
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="274" viewBox="0 0 460 274" role="img" aria-label="@animatorluffy: 11 merged pull requests">
 <style>
   text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; }
   .card { fill: #ffffff; stroke: #d0d7de; }
@@ -22,14 +22,14 @@
 </style>
 <rect x="0.5" y="0.5" width="459" height="273" rx="8" class="card"/>
 <text x="24" y="34" class="title">@animatorluffy · open-source pull requests</text>
-<text x="24" y="80" class="big">10</text>
+<text x="24" y="80" class="big">11</text>
 <text x="74" y="80" class="label"> of 100 merged</text>
 <rect x="24" y="96" width="412" height="8" rx="4" class="track"/>
-<rect x="24" y="96" width="41" height="8" rx="4" class="fill"/>
-<text x="24" y="132" class="label">12 open · 0 closed without merging</text>
+<rect x="24" y="96" width="45" height="8" rx="4" class="fill"/>
+<text x="24" y="132" class="label">11 open · 0 closed without merging</text>
 <text x="24" y="162" class="head">Recently merged</text>
-<text x="24" y="184" class="item"><tspan class="tick">✓</tspan> WhiteBr1ck/agy-powertools #932</text>
-<text x="24" y="206" class="item"><tspan class="tick">✓</tspan> arabold/docs-mcp-server #760</text>
-<text x="24" y="228" class="item"><tspan class="tick">✓</tspan> open-wanderer/wanderer #1646</text>
+<text x="24" y="184" class="item"><tspan class="tick">✓</tspan> Q00/ouroboros #3243</text>
+<text x="24" y="206" class="item"><tspan class="tick">✓</tspan> WhiteBr1ck/agy-powertools #932</text>
+<text x="24" y="228" class="item"><tspan class="tick">✓</tspan> arabold/docs-mcp-server #760</text>
 <text x="436" y="258" class="foot" text-anchor="end">pr-scoreboard</text>
 </svg>
