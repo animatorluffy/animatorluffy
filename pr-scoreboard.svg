@@ -26,7 +26,7 @@
 <text x="74" y="80" class="label"> of 100 merged</text>
 <rect x="24" y="96" width="412" height="8" rx="4" class="track"/>
 <rect x="24" y="96" width="45" height="8" rx="4" class="fill"/>
-<text x="24" y="132" class="label">11 open · 0 closed without merging</text>
+<text x="24" y="132" class="label">14 open · 0 closed without merging</text>
 <text x="24" y="162" class="head">Recently merged</text>
 <text x="24" y="184" class="item"><tspan class="tick">✓</tspan> Q00/ouroboros #3243</text>
 <text x="24" y="206" class="item"><tspan class="tick">✓</tspan> WhiteBr1ck/agy-powertools #932</text>
